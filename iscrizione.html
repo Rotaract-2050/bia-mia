@@ -1,32 +1,35 @@
 <!DOCTYPE html>
 <html lang="it">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BiàMia – Iscrizione al concorso fotografico</title>
-    <meta name="description" content="Iscriviti a BiàMia, il concorso fotografico del Rotary Club e del Rotaract Club Abbiategrasso. Iscrizioni aperte fino al 28 febbraio 2027.">
-    <script async src="https://tally.so/widgets/embed.js"></script>
-    <style>
-      html, body { margin: 0; height: 100%; overflow: hidden; background: #faf9f5; }
-      body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-      .bar {
-        position: absolute; top: 0; left: 0; right: 0; height: 56px; box-sizing: border-box;
-        display: flex; align-items: center; justify-content: space-between; gap: 16px;
-        padding: 0 20px; background: #1F3B83; color: #fff;
-      }
-      .bar a { color: #fff; text-decoration: none; }
-      .bar img { display: block; height: 30px; width: auto; }
-      .back { font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); white-space: nowrap; }
-      .back:hover { background: rgba(255,255,255,.12); }
-      iframe { position: absolute; top: 56px; right: 0; bottom: 0; left: 0; width: 100%; height: calc(100% - 56px); border: 0; }
-    </style>
-  </head>
-  <body>
-    <header class="bar">
-      <a href="index.html" aria-label="BiàMia – torna al sito"><img src="logo/BiAmia_Corona_una_riga_blu.svg" alt="BiàMia"></a>
-      <a class="back" href="index.html">← Torna al sito</a>
-    </header>
-    <iframe data-tally-src="https://tally.so/r/KpMjVV?transparentBackground=1" width="100%" height="100%" frameborder="0" marginheight="0" marginwidth="0" title="BiàMia – Iscrizione al concorso fotografico"></iframe>
-    <noscript><p style="position:absolute;top:72px;left:20px">Per iscriverti apri <a href="https://tally.so/r/KpMjVV">il modulo di iscrizione</a>.</p></noscript>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiàMia – Iscrizione al concorso fotografico</title>
+  <meta name="description" content="Iscriviti a BiàMia, il concorso fotografico del Rotary Club e del Rotaract Club Abbiategrasso. Iscrizioni aperte fino al 28 febbraio 2027.">
+  <link rel="icon" href="logo/BiAmia_Corona_due_righe_blu.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/iscrizione.css">
+  <link rel="stylesheet" href="assets/css/consent.css">
+  <script src="assets/js/consent.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <a href="index.html" aria-label="BiàMia – torna al sito"><img src="logo/BiAmia_Corona_una_riga_blu.svg" alt="BiàMia"></a>
+    <a class="back" href="index.html">← Torna al sito</a>
+  </header>
+
+  <!-- Il modulo Tally viene caricato solo dopo il consenso (vedi assets/js/consent.js). -->
+  <iframe class="form-frame" data-consent="tally" data-src="https://tally.so/r/KpMjVV?transparentBackground=1" title="BiàMia – Iscrizione al concorso fotografico" hidden></iframe>
+
+  <div class="gate" data-consent-placeholder="tally">
+    <div class="gate__box">
+      <h1 class="gate__title">Il modulo di iscrizione</h1>
+      <p>Il modulo per iscriversi e caricare le foto è fornito da <strong>Tally</strong> (tally.so), un servizio esterno. Lo carichiamo solo se sei d’accordo: Tally riceverà il tuo indirizzo IP e i dati che inserirai nel modulo.</p>
+      <div class="gate__actions">
+        <button type="button" class="gate__btn" data-consent-grant="tally">Carica il modulo</button>
+        <a class="gate__link" href="https://tally.so/r/KpMjVV" target="_blank" rel="noopener">oppure aprilo su tally.so</a>
+      </div>
+      <p class="gate__note">Dettagli nell’<a href="privacy.html">informativa privacy</a>. Puoi cambiare idea quando vuoi da <button type="button" class="gate__inline" data-consent-open>Preferenze privacy</button>.</p>
+    </div>
+  </div>
+</body>
 </html>
