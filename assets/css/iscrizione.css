@@ -15,6 +15,21 @@ body { font-family: 'Open Sans', system-ui, sans-serif; color: #1b2333; }
   border: 1px solid rgba(255, 255, 255, .35); white-space: nowrap;
 }
 .back:hover { background: rgba(255, 255, 255, .12); }
+.bar__end { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.orgs {
+  display: flex; align-items: center; gap: 10px; padding: 5px 10px;
+  background: #fff; border-radius: 8px;
+}
+.bar .orgs img { height: 26px; }
+@media (max-width: 600px) {
+  .bar { padding: 0 12px; gap: 8px; }
+  .bar img { height: 24px; }
+  .bar__end { gap: 8px; }
+  .orgs { gap: 6px; padding: 4px 7px; }
+  .bar .orgs img { height: 20px; }
+  .back { font-size: 0; padding: 8px 12px; }
+  .back::before { content: '← Sito'; font-size: 13px; }
+}
 
 .form-frame {
   position: absolute; top: 56px; right: 0; bottom: 0; left: 0;

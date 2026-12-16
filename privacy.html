@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/consent.css">
   <script src="assets/js/consent.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
 </head>
 <body>
 
@@ -17,12 +18,19 @@
   <div class="site-header__inner">
     <a class="brand" href="index.html">
       <img src="logo/BiAmia_Corona_una_riga_blu_trasparente.svg" alt="BiàMia" width="372" height="153">
-      <span class="brand__sub">Rotary e Rotaract Club Abbiategrasso</span>
     </a>
-    <nav class="nav" aria-label="Sezioni">
+    <nav class="nav" id="site-nav" aria-label="Sezioni">
       <a href="index.html">← Torna al sito</a>
+      <a class="nav__cta" href="iscrizione.html">Partecipa al concorso</a>
     </nav>
+    <div class="site-header__orgs">
+      <img class="org-logo org-logo--rotary" src="assets/img/organizzatori/rotary-header.png" alt="Rotary Club Abbiategrasso" width="199" height="75">
+      <img class="org-logo org-logo--rotaract" src="assets/img/organizzatori/rotaract-header.png" alt="Rotaract Club Abbiategrasso" width="335" height="120">
+    </div>
     <a class="site-header__cta" href="iscrizione.html">Partecipa</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Apri il menu">
+      <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+    </button>
   </div>
 </header>
 
@@ -36,7 +44,7 @@
 
     <h2>1. Titolari del trattamento</h2>
     <p>Contitolari del trattamento sono il <strong>Rotary Club Abbiategrasso</strong> e il <strong>Rotaract Club Abbiategrasso</strong>, Via A. Lamarmora 6, 20081 Abbiategrasso (MI).<br>
-    Per qualsiasi richiesta sulla privacy scrivi a <a href="mailto:emmaiocchi@gmail.com">emmaiocchi@gmail.com</a>; per informazioni sul concorso a <a href="mailto:info@biamia.it">info@biamia.it</a>.</p>
+    Per qualsiasi richiesta sulla privacy scrivi a <a href="mailto:emmaiocchi@gmail.com">emmaiocchi@gmail.com</a>; per informazioni sul concorso a <a href="mailto:rotaryabbiategrasso@gmail.com">rotaryabbiategrasso@gmail.com</a>.</p>
 
     <h2>2. Dati di navigazione</h2>
     <p>Come ogni sito, il server che lo ospita registra automaticamente alcuni dati tecnici delle richieste (indirizzo IP, data e ora, pagina richiesta, tipo di browser). Servono solo a far funzionare il sito e a proteggerlo da abusi, non vengono usati per identificarti né per profilarti. La base giuridica è il legittimo interesse dei titolari (art. 6.1.f GDPR); i dati sono conservati dal fornitore di hosting per il tempo strettamente necessario.</p>
