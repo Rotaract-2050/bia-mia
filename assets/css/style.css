@@ -516,6 +516,9 @@ h1, h2, p, figure { margin: 0; }
   display: flex; align-items: center; justify-content: center; overflow: hidden;
 }
 .footer-logo img { width: 100%; height: 100%; object-fit: contain; }
+a.footer-logo { transition: transform .15s ease, box-shadow .15s ease; }
+a.footer-logo:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, .3); }
+a.footer-logo:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
 .footer-logo--generali img { width: auto; height: 48px; }
 .footer-logo--borgo { background: var(--verde-borgo); }
 .footer-logo--borgo img { width: 108px; height: auto; }
