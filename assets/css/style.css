@@ -432,6 +432,23 @@ h1, h2, p, figure { margin: 0; }
 .premi__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .premi__text { display: flex; flex-direction: column; gap: 20px; }
 .premi__text p { font-size: 17px; line-height: 1.7; color: var(--azzurro-pallido); text-wrap: pretty; }
+.prizes {
+  list-style: none; margin: 4px 0 0; padding: 0;
+  border-top: 1px solid rgba(255, 255, 255, .2);
+}
+.prize {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+  padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, .2);
+}
+.prize__place { font-size: 16px; color: var(--azzurro-pallido); }
+.prize__place strong { color: #fff; font-weight: 700; }
+.prize__amount {
+  flex: none; font-family: var(--serif); font-size: 28px; line-height: 1;
+  color: var(--oro); font-variant-numeric: tabular-nums;
+}
+.prize--top .prize__amount { font-size: 36px; }
+.prize--special { border-bottom: 0; margin-top: 10px; padding: 14px 18px;
+  border: 1px solid var(--oro); border-radius: 14px; }
 .pill-oro {
   align-self: flex-start; padding: 8px 14px; border-radius: 999px;
   border: 1px solid var(--oro); color: var(--oro); font-size: 14px; font-weight: 700;
